@@ -1,0 +1,30 @@
+{
+  "name": "human-body-3d",
+  "version": "1.0.0",
+  "description": "A 3D human body for your website or app: real anatomy with 1,838 named parts to show, color and press, and a 3D pain map people mark. React, React Native, HTML tag, plain JavaScript.",
+  "keywords": ["3d human body", "human body", "anatomy", "3d anatomy", "pain map", "body map", "body chart", "pain chart", "body diagram", "body highlighter", "muscles", "skeleton", "organs", "physiotherapy", "physical therapy", "intake form", "medical", "health", "react", "react-native", "expo", "web component", "threejs", "webgl"],
+  "homepage": "https://humanome.co/3d-body-for-websites",
+  "repository": { "type": "git", "url": "git+https://github.com/founden-bot/human-body-3d.git" },
+  "bugs": { "url": "https://github.com/founden-bot/human-body-3d/issues" },
+  "license": "MIT",
+  "author": "Humanome <hello@humanome.co> (https://humanome.co)",
+  "type": "module",
+  "sideEffects": ["./src/element.js", "./dist/element.js", "./dist/element.cjs", "./dist/human-body.js"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/human-body.js",
+  "jsdelivr": "./dist/human-body.js",
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs" },
+    "./element": { "types": "./types/element.d.ts", "import": "./dist/element.js", "require": "./dist/element.cjs" },
+    "./react": { "types": "./types/react.d.ts", "import": "./dist/react.js", "require": "./dist/react.cjs" },
+    "./react-native": { "types": "./types/react-native.d.ts", "import": "./dist/react-native.js", "require": "./dist/react-native.cjs" },
+    "./parts.json": "./parts.json",
+    "./areas.json": "./areas.json",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "types", "parts.json", "areas.json", "README.md", "LICENSE"],
+  "peerDependencies": { "react": ">=17", "react-native": ">=0.70", "react-native-webview": ">=11" },
+  "peerDependenciesMeta": { "react": { "optional": true }, "react-native": { "optional": true }, "react-native-webview": { "optional": true } }
+}

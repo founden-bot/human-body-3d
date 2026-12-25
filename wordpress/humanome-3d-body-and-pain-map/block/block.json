@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "humanome/body",
+  "version": "1.0.0",
+  "title": "3D body",
+  "category": "media",
+  "icon": "universal-access",
+  "description": "A 3D human body people turn and press, or mark where it hurts.",
+  "keywords": ["anatomy", "pain map", "body chart"],
+  "textdomain": "humanome-3d-body-and-pain-map",
+  "attributes": {
+    "mode": { "type": "string", "enum": ["body", "pain"], "default": "body" },
+    "layers": { "type": "string", "default": "muscles,bones" },
+    "parts": { "type": "string", "default": "" },
+    "rest": { "type": "string", "enum": ["glass", "solid", "none"], "default": "glass" },
+    "labels": { "type": "boolean", "default": false },
+    "view": { "type": "string", "enum": ["front", "back", "left", "right"], "default": "front" },
+    "spin": { "type": "boolean", "default": false },
+    "controls": { "type": "boolean", "default": true },
+    "accent": { "type": "string", "default": "" },
+    "background": { "type": "string", "default": "" },
+    "height": { "type": "number", "default": 600 },
+    "fills": { "type": "string", "default": "" },
+    "languages": { "type": "string", "default": "en" }
+  },
+  "supports": { "align": ["wide", "full"], "html": false, "spacing": { "margin": true } },
+  "example": { "attributes": { "height": 400 } },
+  "editorScript": "humanome-body-block"
+}

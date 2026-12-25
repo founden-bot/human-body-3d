@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A pain map in a form</title>
+<script src="https://humanome.co/body-embed/v1.js" async></script>
+<style>body { font: 16px/1.5 system-ui; max-width: 640px; margin: 40px auto; padding: 0 16px } button { font: inherit; padding: 10px 20px }</style>
+<h1>Before your visit</h1>
+<form onsubmit="event.preventDefault(); out.textContent = new FormData(this).get('pain') || 'No marks yet.'">
+  <p>Press the body where it hurts.</p>
+  <human-body mode="pain" name="pain" style="height:600px"></human-body>
+  <p><button>Send</button></p>
+  <p id="out" role="status"></p>
+</form>
+</html>
